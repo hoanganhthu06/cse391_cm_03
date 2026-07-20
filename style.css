@@ -1,0 +1,122 @@
+:root {
+    --cm-primary: #0f766e;
+    --cm-bg: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--cm-bg);
+    color: #1f2937;
+}
+
+/* Header */
+
+.cm-header {
+    background: var(--cm-primary);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Navigation */
+.cm-nav {
+    list-style: none;
+    padding: 10px;
+    background: #333;
+}
+
+.cm-nav a {
+    color: white;
+    text-decoration: none;
+    display: block; /* giữ dọc */
+    margin: 5px 0;
+}
+
+.cm-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main layout */
+main {
+    padding: 20px;
+}
+
+/* Table */
+.cm-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cm-table th,
+.cm-table td {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Zebra */
+.cm-table tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+/* Hover */
+.cm-table tbody tr:hover {
+    background: #ccfbf1;
+}
+
+/* Figure */
+figure {
+    margin: 0;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+/* Form */
+form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 24rem;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+/* Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--cm-primary);
+}
+
+/* Button */
+button {
+    background: var(--cm-primary);
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d5f5a; /* đậm hơn */
+}
+
+/* Footer */
+footer {
+    background: #f2f2f2;
+    padding: 15px;
+    text-align: center;
+    margin-top: 30px;
+}
